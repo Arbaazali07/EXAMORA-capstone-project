@@ -1,5 +1,4 @@
 # EXAMORA: Smart Online Examination & Assessment Management System
-## University DBMS Capstone Project (MySQL 8.0 Engine)
 
 ![EXAMORA Badge](https://img.shields.io/badge/Database-MySQL%208.0%20(InnoDB)-blue)
 ![Backend](https://img.shields.io/badge/Backend-Node.js%20%7C%20Express-green)
